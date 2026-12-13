@@ -5,6 +5,7 @@
     <Nullable>enable</Nullable>
     <ImplicitUsings>enable</ImplicitUsings>
 	  <NuGetAudit>false</NuGetAudit>
+    <DefaultItemExcludes>$(DefaultItemExcludes);AnaStefanLab7\**</DefaultItemExcludes>
   </PropertyGroup>
 
   <ItemGroup>
